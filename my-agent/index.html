@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Простой agent loop</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  #log, #prompt { display: block; margin: 10px 0; }
+  #log { height: 300px; overflow-y: scroll; padding: 10px; border: 1px solid #ccc; }
+  input[type="text"] { width: 90%; padding: 5px; margin-right: 10px; }
+  button { width: 140px; }
+  #controls { margin: 10px 0; }
+  #ctxInfo { font-family: monospace; color: #444; margin: 5px 0; }
+</style>
+</head>
+<body>
+<h1>Простой agent loop</h1>
+<input id="prompt" type="text" placeholder="Введите сообщение...">
+<button id="send">Отправить</button>
+<div id="controls">
+  <label><input type="checkbox" id="allowTools" checked> Разрешить выполнение tool</label>
+  <button id="summarize">Сжать историю</button>
+</div>
+<div id="ctxInfo"></div>
+<div id="log"></div>
+<script src="app.js"></script>
+</body>
+</html>
